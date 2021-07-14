@@ -1,0 +1,1 @@
+转载：https://github.com/jenly1314/ZXingLite
